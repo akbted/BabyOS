@@ -2,17 +2,17 @@ import argparse
 import logging
 from pathlib import Path
 
-from babyos.alerts import NoopNotifier, NtfyNotifier
-from babyos.audio import AudioRingBuffer, FileMic, MicSource, SoundDeviceMic
-from babyos.awake import MotionDetector
-from babyos.cry import MelPatchCryDetector
-from babyos.events import State
-from babyos.logging_setup import configure_logging
-from babyos.service import MonitorService
-from babyos.settings import Settings
-from babyos.state import StateMachine
-from babyos.storage import ClipWriter, EventStore
-from babyos.vision import Cv2Camera, FileVideo, Picamera2Source
+from babymonitor.alerts import NoopNotifier, NtfyNotifier
+from babymonitor.audio import AudioRingBuffer, FileMic, MicSource, SoundDeviceMic
+from babymonitor.awake import MotionDetector
+from babymonitor.cry import MelPatchCryDetector
+from babymonitor.events import State
+from babymonitor.logging_setup import configure_logging
+from babymonitor.service import MonitorService
+from babymonitor.settings import Settings
+from babymonitor.state import StateMachine
+from babymonitor.storage import ClipWriter, EventStore
+from babymonitor.vision import Cv2Camera, FileVideo, Picamera2Source
 
 
 def build_parser() -> argparse.ArgumentParser:

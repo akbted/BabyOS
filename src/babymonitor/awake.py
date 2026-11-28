@@ -2,7 +2,7 @@ from typing import Protocol
 
 import numpy as np
 
-from babyos.settings import Settings
+from babymonitor.settings import Settings
 
 
 class ActivityDetector(Protocol):

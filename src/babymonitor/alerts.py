@@ -4,8 +4,8 @@ from typing import Protocol
 
 import httpx
 
-from babyos.events import Alert
-from babyos.settings import Settings
+from babymonitor.events import Alert
+from babymonitor.settings import Settings
 
 
 class Notifier(Protocol):

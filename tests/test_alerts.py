@@ -2,9 +2,9 @@ import logging
 
 import httpx
 
-from babyos.alerts import NtfyNotifier
-from babyos.events import Alert, State
-from babyos.settings import Settings
+from babymonitor.alerts import NtfyNotifier
+from babymonitor.events import Alert, State
+from babymonitor.settings import Settings
 
 
 def test_ntfy_notifier_posts_with_priority() -> None:

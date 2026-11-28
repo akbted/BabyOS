@@ -6,7 +6,7 @@ from wave import open as open_wave
 
 import numpy as np
 
-from babyos.events import Alert, State
+from babymonitor.events import Alert, State
 
 
 class EventStore:

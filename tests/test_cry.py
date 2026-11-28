@@ -1,6 +1,6 @@
 import numpy as np
 
-from babyos.cry import LOG_OFFSET, _mel_filterbank
+from babymonitor.cry import LOG_OFFSET, _mel_filterbank
 
 
 def test_mel_filterbank_matches_yamnet_layout() -> None:

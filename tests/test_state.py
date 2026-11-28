@@ -1,6 +1,6 @@
-from babyos.events import Detection, State
-from babyos.settings import Settings
-from babyos.state import StateMachine
+from babymonitor.events import Detection, State
+from babymonitor.settings import Settings
+from babymonitor.state import StateMachine
 
 
 def make_settings(**overrides: object) -> Settings:

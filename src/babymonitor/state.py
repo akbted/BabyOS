@@ -1,8 +1,8 @@
 from collections import deque
 from time import monotonic
 
-from babyos.events import Alert, Detection, State
-from babyos.settings import Settings
+from babymonitor.events import Alert, Detection, State
+from babymonitor.settings import Settings
 
 
 class CryTracker:

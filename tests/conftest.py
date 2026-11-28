@@ -1,6 +1,6 @@
 import pytest
 
-from babyos.settings import Settings
+from babymonitor.settings import Settings
 
 
 @pytest.fixture

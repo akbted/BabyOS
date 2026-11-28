@@ -3,7 +3,7 @@ from wave import open as open_wave
 
 import numpy as np
 
-from babyos.audio import AudioRingBuffer, FileMic
+from babymonitor.audio import AudioRingBuffer, FileMic
 
 
 def test_file_mic_blocks_and_ring_buffer(tmp_path: Path) -> None:

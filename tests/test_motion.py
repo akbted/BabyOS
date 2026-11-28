@@ -1,7 +1,7 @@
 import numpy as np
 
-from babyos.awake import MotionDetector
-from babyos.settings import Settings
+from babymonitor.awake import MotionDetector
+from babymonitor.settings import Settings
 
 
 def test_motion_detector_reports_change_and_darkness() -> None:

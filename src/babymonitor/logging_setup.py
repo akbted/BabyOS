@@ -1,7 +1,7 @@
 import logging
 from logging.handlers import RotatingFileHandler
 
-from babyos.settings import Settings
+from babymonitor.settings import Settings
 
 
 def configure_logging(settings: Settings) -> logging.Logger:

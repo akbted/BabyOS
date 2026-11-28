@@ -6,15 +6,15 @@ from typing import Protocol
 
 import numpy as np
 
-from babyos.alerts import Notifier
-from babyos.audio import AudioRingBuffer, MicSource
-from babyos.awake import ActivityDetector
-from babyos.cry import CryDetector
-from babyos.events import Alert, Detection
-from babyos.settings import Settings
-from babyos.state import StateMachine
-from babyos.storage import ClipWriter, EventStore
-from babyos.vision import FrameSource
+from babymonitor.alerts import Notifier
+from babymonitor.audio import AudioRingBuffer, MicSource
+from babymonitor.awake import ActivityDetector
+from babymonitor.cry import CryDetector
+from babymonitor.events import Alert, Detection
+from babymonitor.settings import Settings
+from babymonitor.state import StateMachine
+from babymonitor.storage import ClipWriter, EventStore
+from babymonitor.vision import FrameSource
 
 
 class RunnableService(Protocol):
